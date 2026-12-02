@@ -38,7 +38,7 @@
 
 ## 石墩子旋转一小时
 
-<img src="https://stone.professorlee.work/api/stone/linke-e/linke-e" alt="Stone Badge" width="200" />
+![Stone Badge](https://stone.professorlee.work/api/stone/linke-e/linke-e)
 
 ---
 
